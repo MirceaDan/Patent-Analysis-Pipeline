@@ -1,4 +1,55 @@
-# Patent Analysis Pipeline (M/P/R/I)
+<img width="860" height="520" alt="fig1_system_architecture" src="https://github.com/user-attachments/assets/a5bf4101-182c-4923-b6eb-cd116649537d" /># Patent Analysis Pipeline (M/P/R/I)
+
+## System Architecture!<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" font-family="Times New Roman,serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0L10,4L0,8z"/></marker></defs>
+<rect width="860" height="520" fill="white"/>
+<rect x="60" y="40" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="175.0" y="67" text-anchor="middle" font-weight="bold">Patent record input</text>
+<text x="175.0" y="87" text-anchor="middle" font-size="12">title, abstract, owner metadata</text>
+<text x="286" y="34" text-anchor="end">100</text>
+<rect x="60" y="130" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="175.0" y="157" text-anchor="middle" font-weight="bold">Figure acquisition</text>
+<text x="175.0" y="177" text-anchor="middle" font-size="12">crawler: figure images</text>
+<text x="286" y="124" text-anchor="end">110</text>
+<rect x="60" y="220" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="175.0" y="247" text-anchor="middle" font-weight="bold">Vision-language model</text>
+<text x="175.0" y="267" text-anchor="middle" font-size="12">figure descriptions</text>
+<text x="286" y="214" text-anchor="end">120</text>
+<rect x="330" y="130" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="445.0" y="157" text-anchor="middle" font-weight="bold">Semantic evidence extraction</text>
+<text x="445.0" y="177" text-anchor="middle" font-size="12">concepts, relations, roles, spans</text>
+<text x="556" y="124" text-anchor="end">200</text>
+<rect x="330" y="250" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="445.0" y="277" text-anchor="middle" font-weight="bold">Concept lattice (FCA)</text>
+<text x="445.0" y="297" text-anchor="middle" font-size="12">patents x concepts</text>
+<text x="556" y="244" text-anchor="end">300</text>
+<rect x="330" y="370" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="445.0" y="397" text-anchor="middle" font-weight="bold">M/P/R/I classifier</text>
+<text x="445.0" y="417" text-anchor="middle" font-size="12">four category scores</text>
+<text x="556" y="364" text-anchor="end">400</text>
+<rect x="600" y="130" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="715.0" y="157" text-anchor="middle" font-weight="bold">Technical capability graph</text>
+<text x="715.0" y="177" text-anchor="middle" font-size="12">company-level aggregation</text>
+<text x="826" y="124" text-anchor="end">500</text>
+<rect x="600" y="250" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="715.0" y="277" text-anchor="middle" font-weight="bold">Organizational inference</text>
+<text x="715.0" y="297" text-anchor="middle" font-size="12">candidate structures, abstention</text>
+<text x="826" y="244" text-anchor="end">600</text>
+<rect x="600" y="370" width="230" height="64" fill="white" stroke="black" stroke-width="2"/>
+<text x="715.0" y="397" text-anchor="middle" font-weight="bold">Provenance store</text>
+<text x="715.0" y="417" text-anchor="middle" font-size="12">patent / passage / figure links</text>
+<text x="826" y="364" text-anchor="end">700</text>
+<line x1="175.0" y1="104" x2="175.0" y2="130" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="175.0" y1="194" x2="175.0" y2="220" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="290" y1="252.0" x2="330" y2="162.0" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="290,72 310,72 310,150 330,150" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="445.0" y1="194" x2="445.0" y2="250" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="445.0" y1="314" x2="445.0" y2="370" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="560" y1="162.0" x2="600" y2="162.0" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="715.0" y1="194" x2="715.0" y2="250" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<line x1="560" y1="402" x2="600" y2="402" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="830,162 845,162 845,402 830,402" fill="none" stroke="black" stroke-width="2" marker-end="url(#a)"/>
+<text x="430" y="500" text-anchor="middle" font-size="18" font-weight="bold">FIG. 1</text></svg>[Uploading fig1_system_architecture.svg…]()
 
 ## What is this?
 
